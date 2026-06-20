@@ -83,7 +83,7 @@
     "substyle-jss": "^4.0.1",
     "webpack": "^4.35.2",
     "webpack-cli": "^3.3.5",
-    "webpack-dev-server": "^3.7.2"
+    "webpack-dev-server": "^5.2.5"
   },
   "dependencies": {
     "@babel/runtime": "7.4.5",
